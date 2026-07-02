@@ -1,4 +1,4 @@
-# Companion Data — "Availability Beyond Execution: Response-Oriented Throttling in Energy-Driven IoT"
+# Companion Data
 
 Experimental **results** and **statistical analysis** for the paper. The NS-3
 simulation source is not included: the device dynamics are fully specified by the
@@ -6,13 +6,13 @@ formal model in the paper (Section ⟨X⟩), and the data below reproduce every
 statistic and figure reported.
 
 ## Contents
-- `resultadosObtidos.csv` — one row per (scenario, device); outcome metrics.
-- `analysis_stats.py` — Friedman, Kendall's W, Wilcoxon (Holm), rank-biserial (paper Sec. 4.5).
-- `spearman_check.py` — Spearman sensitivity table (Sec. 4.6).
-- `gen_boxplot_disponibilidade.py` — Figure 1 (TA/TR distributions).
-- `gen_heatmap_correlacoes.py` — Figure 2 (Spearman heatmap).
-- `gen_intervalo_cenarios.py` — Figure 3 (availability vs. request interval).
-- `figures/` — output directory for the generated figures.
+- `resultadosObtidos.csv` one row per (scenario, device); outcome metrics.
+- `analysis_stats.py` Friedman, Kendall's W, Wilcoxon (Holm), rank-biserial (paper Sec. 4.5).
+- `spearman_check.py` Spearman sensitivity table (Sec. 4.6).
+- `gen_boxplot_disponibilidade.py` Figure 1 (TA/TR distributions).
+- `gen_heatmap_correlacoes.py` Figure 2 (Spearman heatmap).
+- `gen_intervalo_cenarios.py` Figure 3 (availability vs. request interval).
+- `figures/` output directory for the generated figures.
 
 ## Experimental design
 - 4 devices: DISP1 (no throttling, baseline), DISP2 (fixed threshold),
